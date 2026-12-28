@@ -95,3 +95,8 @@ dialog h2{font-size:26px;padding-right:44px}dialog .x{position:absolute;right:14
 .msg{border-radius:11px;padding:10px 13px;margin:12px 0 0;background:var(--okbg)}.msg.bad{background:var(--nobg)}.row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
 footer{border-top:1.5px solid var(--line);font-size:14.5px;color:var(--mut)}footer .in{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}footer p{margin:0}.doc h2{margin-top:32px}.doc li{max-width:66ch}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* LRDI / Quant switch: in the header on wide screens, above the page on small ones */
+.bar .sj{flex-wrap:nowrap;margin-left:6px}.bar .sj button{min-height:38px;padding:6px 13px}.sjm{display:none}
+@media(max-width:1060px){.bar .sj{display:none}.sjm{display:block;background:var(--bg);border-bottom:1.5px solid var(--line);padding:10px max(5vw,16px)}.sjm .sj{display:flex;max-width:420px;margin:auto}.sjm .sj button{flex:1;min-height:44px}body.testing .sjm{display:none}}
+.note ul{margin:4px 0 0;padding-left:1.2em}.qp{margin-top:16px}.qp:empty{display:none}.q .note{margin-top:14px}.qv{max-width:440px;margin:0 0 14px}

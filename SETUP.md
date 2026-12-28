@@ -1,4 +1,4 @@
-# Putting LRDI for CAT online
+# Putting CAT Prep online
 
 The `site` folder is the whole website. It works without accounts from the start: progress then stays in each visitor's browser. Steps 1 to 4 switch on login.
 

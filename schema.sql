@@ -1,4 +1,4 @@
--- LRDI for CAT: run once in Supabase > SQL Editor. Safe to run again.
+-- CAT Prep: run once in Supabase > SQL Editor. Safe to run again.
 
 create table if not exists public.progress (
   user_id    uuid primary key references auth.users (id) on delete cascade,
