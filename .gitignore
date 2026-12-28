@@ -1,5 +1,6 @@
 # Private: holds the textbook answer keys. Never commit it.
 admin.sql
+admin-update.sql
 book.js
 book.json
 .DS_Store

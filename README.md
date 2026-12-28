@@ -3,7 +3,7 @@
 A study site for CAT, with an LRDI section and a Quant section.
 
 - LRDI: 16 chapters, 656 original practice questions and 5 timed mock tests
-- Quant: 1 of 20 chapters so far (Percentages), with 40 original questions, each with its own step-by-step solution
+- Quant: 7 of 20 chapters so far (Arithmetic), with 280 original questions, each with its own step-by-step solution
 - Every chapter has an animated lesson, solved examples and 10 practice sets
 - Random question mode, practice timer, light and dark mode
 - Optional accounts, with progress kept across devices (Supabase)

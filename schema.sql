@@ -2,9 +2,12 @@
 
 create table if not exists public.progress (
   user_id    uuid primary key references auth.users (id) on delete cascade,
-  data       jsonb not null check (octet_length(data::text) <= 200000),
+  data       jsonb not null check (octet_length(data::text) <= 1000000),
   updated_at timestamptz not null default now()
 );
+-- Older copies of this table had a smaller limit
+alter table public.progress drop constraint if exists progress_data_check;
+alter table public.progress add constraint progress_data_check check (octet_length(data::text) <= 1000000);
 create table if not exists public.reports (
   id          bigint generated always as identity primary key,
   user_id     uuid not null default auth.uid() references auth.users (id) on delete cascade,
