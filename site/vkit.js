@@ -15,4 +15,8 @@ const od=(S,u,e,h,...L)=>{const at=+'31402204130241302443120'[(c=c+1)%23],o=P4[c
 const set=(k,t,lv,time,p,key,...q)=>({id:`n${n}-`+k,t,lv,time,p,key,cl:[],q:q.map((y,i)=>({...y,id:`n${n}-${k}-${i+1}`}))});
 const les=(t,b,p,trap,fast,...steps)=>({t,b,p,trap,fast,steps});
 const sv=(t,lv,time,trap,fast,q)=>({t,lv,time,p:q.p||'',cl:q.j||[],q:q.x+(q.o&&!/^Blank/.test(q.o[0])?`<span class="opl">${q.o.map((o,i)=>`<span>(${'abcd'[i]}) ${o}</span>`).join('')}</span>`:''),a:q.a,trap,fast,steps:[...q.st,...(q.o?[[`Answer: (${'abcd'[q.a]}). ${q.e}`,q.st[q.st.length-1][1]]]:[])]});
-return{X,sm,pc,pl,pj,od,set,les,sv,mk}};
+let z=n*7919,bag=[];const pos=()=>{if(!bag.length){bag=[0,1,2,3,0,1,2,3];for(let i=7;i;i--){z=(z*1103515245+12345)%2147483648;const j=Math.floor(z/65536)%(i+1);[bag[i],bag[j]]=[bag[j],bag[i]]}}return bag.pop()};
+const rq=(x,r,w1,w2,w3,e,h,...L)=>P=>{const o=[w1,w2,w3].map(y=>y.split(' :: ')),a=pos(),O=o.map(y=>y[0]),W=o.map(y=>y[1]);O.splice(a,0,r);W.splice(a,0,'');const q={x,o:O,a,w:W,e,h};let last=[P[0]];q.rc=1;q.st=L.map(l=>{const[a,...m]=l.split(' | '),f=P.filter(p=>m.some(y=>p.includes(y)));if(f.length)last=f;return[a,X(last.join('\n'),...m)]});return q};
+const rc=(k,t,lv,time,P,key,...q)=>({...set(k,t,lv,time,'',key,...q.map(f=>f(P))),rc:P});
+const sr=(t,lv,time,trap,fast,P,f)=>{const q=f(P);q.p=P.join('\n');return sv(t,lv,time,trap,fast,q)};
+return{X,sm,pc,pl,pj,od,set,les,sv,mk,rq,rc,sr}};

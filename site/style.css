@@ -112,3 +112,5 @@ footer{border-top:1.5px solid var(--line);font-size:14.5px;color:var(--mut)}foot
 .bar .sj{flex-wrap:nowrap;margin-left:6px}.bar .sj button{min-height:38px;padding:6px 13px}.sjm{display:none}
 @media(max-width:1060px){.bar .sj{display:none}.sjm{display:block;background:var(--bg);border-bottom:1.5px solid var(--line);padding:10px max(5vw,16px)}.sjm .sj{display:flex;max-width:420px;margin:auto}.sjm .sj button{flex:1;min-height:44px}body.testing .sjm{display:none}}
 .note ul{margin:4px 0 0;padding-left:1.2em}.qp{margin-top:16px}.qp:empty{display:none}.q .note{margin-top:14px}.qv{max-width:440px;margin:0 0 14px}
+
+.rc{scroll-margin-top:84px}.rc p{font-size:17px;line-height:1.7;margin:0 0 14px;max-width:66ch}.txt+.txt{margin-top:14px}.tp{display:none}@media(max-width:820px){.tp{display:inline-block}}
