@@ -19,4 +19,10 @@ let z=n*7919,bag=[];const pos=()=>{if(!bag.length){bag=[0,1,2,3,0,1,2,3];for(let
 const rq=(x,r,w1,w2,w3,e,h,...L)=>P=>{const o=[w1,w2,w3].map(y=>y.split(' :: ')),a=pos(),O=o.map(y=>y[0]),W=o.map(y=>y[1]);O.splice(a,0,r);W.splice(a,0,'');const q={x,o:O,a,w:W,e,h};let last=[P[0]];q.rc=1;q.st=L.map(l=>{const[a,...m]=l.split(' | '),f=P.filter(p=>m.some(y=>p.includes(y)));if(f.length)last=f;return[a,X(last.join('\n'),...m)]});return q};
 const rc=(k,t,lv,time,P,key,...q)=>({...set(k,t,lv,time,'',key,...q.map(f=>f(P))),rc:P});
 const sr=(t,lv,time,trap,fast,P,f)=>{const q=f(P);q.p=P.join('\n');return sv(t,lv,time,trap,fast,q)};
-return{X,sm,pc,pl,pj,od,set,les,sv,mk,rq,rc,sr}};
+const mq=(p,x,r,w1,w2,w3,e,h,...L)=>{const o=[w1,w2,w3].map(y=>y.split(' :: ')),a=pos(),O=o.map(y=>y[0]),W=o.map(y=>y[1]);O.splice(a,0,r);W.splice(a,0,'');return{p,x,o:O,a,w:W,e,h,st:st(p,L)}};
+const fb=(p,r,...R)=>{const n=p.split('______').length-1,q=mq(p,n>1?'Which words fit the blanks best?':'Which word fits the blank best?',r,...R),v=n>1?r.split(' … '):[r];let i=0;q.st.push(['With the blanks filled.'.replace('blanks',n>1?'blanks':'blank'),X(p.replace(/______/g,()=>v[i++]),...v)]);return q};
+const er=(s,k,f,e,h,...L)=>{const P=s.split('|'),t=P.join(' '),[b,g]=f.split('=>'),z=P.slice();if(!P[k-1].includes(b))throw Error('er: '+b);z[k-1]=P[k-1].replace(b,g);return{p:P.map((y,i)=>y+(i<3?' /':'')).join(' '),x:'Which part of the sentence contains an error?',o:P,a:k-1,nw:1,e,h,st:[...st(t,L),['Corrected.',X(z.join(' '),...(g?[g]:[]))]]}};
+const sc=(p,...R)=>{const q=mq(p,'Which version is correct?',...R);q.st.push(['Corrected.',X(q.o[q.a])]);return q};
+const fj=(S,w1,w2,w3,e,h)=>{const T=S.map(y=>y.split(' :: ')),r=T.map(y=>y[0]).join(''),a=pos(),O=[w1,w2,w3];O.splice(a,0,r);const N={F:'Fact',I:'Inference',J:'Judgement'};return{x:'F is a fact, I an inference, J a judgement. Which order is right?',j:T.map(y=>y[1]),o:O,a,nw:1,e,h,st:T.map((y,i)=>[`${i+1}. ${N[y[0]]}. ${y[2]}`,{jum:{s:[[i+1,y[1]]],m:y[3]?y[3].split(' | '):[]}}])}};
+const us=(w,b,g,g1,g2,g3,e,h)=>{const q=mq('',`In which sentence is “${w}” used wrongly?`,b.replace(/\*/g,''),g1,g2,g3,e,h),m=b.match(/\*(.+?)\*/)[1];delete q.p;q.st=[[e,X(b.replace(/\*/g,''),m)],['Corrected.',X(b.replace(/\*.+?\*/,g),g)]];return q};
+return{X,sm,pc,pl,pj,od,set,les,sv,mk,rq,rc,sr,mq,fb,er,sc,fj,us}};
