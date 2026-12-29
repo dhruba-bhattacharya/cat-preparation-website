@@ -1,3 +1,5 @@
+// the site moved in December 2026: old links go to the same page at the new address
+if(location.hostname=='lrdi-for-cat.pages.dev')location.replace('https://my-cat-prep.pages.dev'+location.pathname+location.search+location.hash);
 // Runs before the page draws, so there is no flash of the wrong theme.
 {const K='lrdi-theme',root=document.documentElement;let m='auto';
 try{m=localStorage.getItem(K)||'auto'}catch{}

@@ -114,3 +114,7 @@ footer{border-top:1.5px solid var(--line);font-size:14.5px;color:var(--mut)}foot
 .note ul{margin:4px 0 0;padding-left:1.2em}.qp{margin-top:16px}.qp:empty{display:none}.q .note{margin-top:14px}.qv{max-width:440px;margin:0 0 14px}
 
 .rc{scroll-margin-top:84px}.rc p{font-size:17px;line-height:1.7;margin:0 0 14px;max-width:66ch}.txt+.txt{margin-top:14px}.tp{display:none}@media(max-width:820px){.tp{display:inline-block}}
+
+.mh{margin:44px 0 18px;padding-top:18px;border-top:1.5px solid var(--line)}
+
+#pyf select{min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);font:inherit;padding:6px 10px;margin:0 8px;max-width:100%}.hb+.sm{margin-top:12px}

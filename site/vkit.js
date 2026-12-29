@@ -2,8 +2,9 @@ window.VK=n=>{
 const X=(t,...m)=>({txt:{t,m}});
 let c=n*7;const nx=k=>{c++;return k};
 const P4=[[2,0,3,1],[1,3,0,2],[3,1,0,2],[1,0,3,2],[2,3,1,0],[3,0,2,1],[1,2,3,0],[2,1,3,0],[3,2,0,1],[0,2,3,1],[0,3,1,2],[2,0,1,3]];
+let z=n*7919,bag=[];const pos=()=>{if(!bag.length){bag=[0,1,2,3,0,1,2,3];for(let i=7;i;i--){z=(z*1103515245+12345)%2147483648;const j=Math.floor(z/65536)%(i+1);[bag[i],bag[j]]=[bag[j],bag[i]]}}return bag.pop()};
 const st=(t,L)=>L.map(l=>{const[a,...m]=l.split(' | ');return[a,X(t,...m)]});
-const mk=(p,x,r,w,e,h,L)=>{const a=(c=c+1)*3%4+(c%5==0?1:0)&3,o=w.map(y=>y.split(' :: '));const O=o.map(y=>y[0]),W=o.map(y=>y[1]);O.splice(a,0,r);W.splice(a,0,'');return{p,x,o:O,a,w:W,e,h,st:st(p,L)}};
+const mk=(p,x,r,w,e,h,L)=>{c=c+1;const a=pos(),o=w.map(y=>y.split(' :: '));const O=o.map(y=>y[0]),W=o.map(y=>y[1]);O.splice(a,0,r);W.splice(a,0,'');return{p,x,o:O,a,w:W,e,h,st:st(p,L)}};
 const sm=(p,r,w1,w2,w3,e,h,...L)=>mk(p,'Which option gives the best summary?',r,[w1,w2,w3],e,h,L);
 const pc=(p,r,w1,w2,w3,e,h,...L)=>mk(p+' ______',"Which sentence completes the paragraph best?",r,[w1,w2,w3],e,h,L);
 const pl=(p,s,a,e,h,...L)=>({p,x:`Where does this sentence fit best?<span class="ins">${s}</span>`,o:['Blank 1','Blank 2','Blank 3','Blank 4'],a:a-1,w:['','','',''],e,h,st:[...st(p,L),['With the sentence in its place.',X(p.replace(`(${a})`,s).replace(/ ?\(\d\)/g,''),s)]]});
@@ -15,7 +16,7 @@ const od=(S,u,e,h,...L)=>{const at=+'31402204130241302443120'[(c=c+1)%23],o=P4[c
 const set=(k,t,lv,time,p,key,...q)=>({id:`n${n}-`+k,t,lv,time,p,key,cl:[],q:q.map((y,i)=>({...y,id:`n${n}-${k}-${i+1}`}))});
 const les=(t,b,p,trap,fast,...steps)=>({t,b,p,trap,fast,steps});
 const sv=(t,lv,time,trap,fast,q)=>({t,lv,time,p:q.p||'',cl:q.j||[],q:q.x+(q.o&&!/^Blank/.test(q.o[0])?`<span class="opl">${q.o.map((o,i)=>`<span>(${'abcd'[i]}) ${o}</span>`).join('')}</span>`:''),a:q.a,trap,fast,steps:[...q.st,...(q.o?[[`Answer: (${'abcd'[q.a]}). ${q.e}`,q.st[q.st.length-1][1]]]:[])]});
-let z=n*7919,bag=[];const pos=()=>{if(!bag.length){bag=[0,1,2,3,0,1,2,3];for(let i=7;i;i--){z=(z*1103515245+12345)%2147483648;const j=Math.floor(z/65536)%(i+1);[bag[i],bag[j]]=[bag[j],bag[i]]}}return bag.pop()};
+
 const rq=(x,r,w1,w2,w3,e,h,...L)=>P=>{const o=[w1,w2,w3].map(y=>y.split(' :: ')),a=pos(),O=o.map(y=>y[0]),W=o.map(y=>y[1]);O.splice(a,0,r);W.splice(a,0,'');const q={x,o:O,a,w:W,e,h};let last=[P[0]];q.rc=1;q.st=L.map(l=>{const[a,...m]=l.split(' | '),f=P.filter(p=>m.some(y=>p.includes(y)));if(f.length)last=f;return[a,X(last.join('\n'),...m)]});return q};
 const rc=(k,t,lv,time,P,key,...q)=>({...set(k,t,lv,time,'',key,...q.map(f=>f(P))),rc:P});
 const sr=(t,lv,time,trap,fast,P,f)=>{const q=f(P);q.p=P.join('\n');return sv(t,lv,time,trap,fast,q)};
