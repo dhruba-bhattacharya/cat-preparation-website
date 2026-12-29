@@ -1,0 +1,420 @@
+window.FORM={
+101:{'The basics':[
+'Percentage of a number | p% of x = {p//100} × x | 15% of 240 = 0.15 × 240 = 36',
+'Part as a percentage | {part//whole} × 100 | 18 of 72: 18/72 × 100 = 25%',
+'Percentage change | {new − old//old} × 100 | From 80 to 92: 12/80 × 100 = 15%'],
+'Multipliers':[
+'Rise by p% | × (1 + {p//100}) | A rise of 12%: × 1.12',
+'Fall by p% | × (1 − {p//100}) | A fall of 12%: × 0.88',
+'Find the old value | old = {new//multiplier} | 460 after a rise of 15%: 460 ÷ 1.15 = 400',
+'Two changes, a% and b% | a + b + {ab//100} % | +20% and −10%: 20 − 10 − 2 = 8%',
+'Up and then down by the same p% | a loss of {p²//100} % | 20% up and 20% down: 400 ÷ 100 = 4% less'],
+'Useful turns':[
+'A is p% more than B | B is {p//100 + p} × 100 % less than A | 25% more: 25/125 × 100 = 20% less',
+'A is p% less than B | B is {p//100 − p} × 100 % more than A | 20% less: 20/80 × 100 = 25% more',
+'Price up p%, same spending | buy {p//100 + p} × 100 % less | Price up 25%: buy 20% less'],
+'Fractions to know by heart':[
+'Halves to sixths | {1//2} = 50%, {1//3} = 33.33%, {1//4} = 25%, {1//5} = 20%, {1//6} = 16.67%',
+'Sevenths to twelfths | {1//7} = 14.29%, {1//8} = 12.5%, {1//9} = 11.11%, {1//11} = 9.09%, {1//12} = 8.33%']},
+102:{'Profit and loss':[
+'Profit | sale price − cost price | Bought at 80, sold at 100: 100 − 80 = 20',
+'Profit in % | {profit//cost} × 100 | 20/80 × 100 = 25%. Always on the cost',
+'Sale price | cost × (1 + {gain%//100}) | 400 with a gain of 15%: 400 × 1.15 = 460',
+'Cost price | {sale//1 + gain%/100} | Sold at 460 with 15% gain: 460 ÷ 1.15 = 400'],
+'Discount':[
+'Sale after discount | marked price × (1 − {d//100}) | 500 with 20% off: 500 × 0.8 = 400',
+'Mark-up and discount together | (1 + {m//100})(1 − {d//100}) = 1 + {gain//100} | 50% up, 20% off: 1.5 × 0.8 = 1.2, a gain of 20%',
+'Two discounts a% and b% | a + b − {ab//100} % | 20% and 10%: 20 + 10 − 2 = 28%',
+'Buy x, get y free | {y//x + y} × 100 % off | Buy 4, get 1 free: 1/5 × 100 = 20%'],
+'Special cases':[
+'Two items at the same sale price, one +p%, one −p% | always a loss of {p²//100} % | p = 10: a loss of 1%',
+'Cost of a items = sale of b items | gain = {a − b//b} × 100 % | Cost of 12 = sale of 10: 2/10 × 100 = 20%',
+'False weight, sold at cost price | gain = {true − given//given} × 100 % | 900 g for 1,000 g: 100/900 × 100 = 11.11%']},
+103:{'Simple interest':[
+'Interest | SI = {P × R × T//100} | 5,000 at 8% for 3 years: 5,000 × 8 × 3 ÷ 100 = 1,200',
+'Amount | A = P + SI = P(1 + {RT//100}) | 5,000 + 1,200 = 6,200',
+'Becomes n times the sum | R × T = 100(n − 1) | Doubles in 8 years: 100 ÷ 8 = 12.5%'],
+'Compound interest':[
+'Amount after n years | A = P(1 + {R//100})^{n} | 10,000 at 10% for 2 years: 10,000 × 1.21 = 12,100',
+'Interest | CI = A − P | 12,100 − 10,000 = 2,100',
+'Added k times a year | A = P(1 + {R//100k})^{kn} | 12% half-yearly for 1 year: 1.06 × 1.06 = 1.1236',
+'Yearly multiplier | {amount of one year//amount of the year before} | 7,260 ÷ 6,600 = 1.1, so 10%',
+'Falling value | P(1 − {R//100})^{n} | 50,000 falling 20% twice: 50,000 × 0.64 = 32,000'],
+'Comparing and paying back':[
+'CI − SI for 2 years | P({R//100})² | 5,000 at 10%: 5,000 × 0.01 = 50',
+'CI − SI for 3 years | P({R//100})²(3 + {R//100}) | 1,000 at 10%: 1,000 × 0.01 × 3.1 = 31',
+'Equal yearly instalments x | loan = {x//1 + r} + {x//(1 + r)²} + … | 2 of 121 at 10%: 121 ÷ 1.1 + 121 ÷ 1.21 = 210',
+'Doubling time (rough) | {72//R} years | At 8%: 72 ÷ 8 = 9 years']},
+104:{'Ratio':[
+'Share of a | {a//a + b} of the total | 600 in 2 : 3: 2/5 × 600 = 240',
+'Joining a : b and b : c | make b equal, then a : b : c | 2 : 3 and 4 : 5 become 8 : 12 : 15',
+'Comparing a : b with c : d | compare a × d with b × c | 3 : 4 and 5 : 7: 21 is more than 20, so 3 : 4 is larger'],
+'Proportion':[
+'a : b = c : d | a × d = b × c | 3 : 4 = 9 : 12, because 3 × 12 = 4 × 9',
+'Mean proportional of a and b | √{ab} | 4 and 9: √36 = 6',
+'Third proportional to a and b | {b²//a} | 4 and 6: 36 ÷ 4 = 9',
+'Sum and difference | {a + b//a − b} = {c + d//c − d} | From 3/1 = 6/2: 4/2 = 8/4'],
+'Variation':[
+'Direct: y grows with x | y = kx, so {y_{1}//x_{1}} = {y_{2}//x_{2}} | 6 kg cost 90, so 10 kg cost 90 × 10 ÷ 6 = 150',
+'Inverse: y falls as x grows | xy = k, so x_{1}y_{1} = x_{2}y_{2} | 6 people take 10 days, so 15 take 60 ÷ 15 = 4',
+'Joint | z = kxy or z = k{x//y} | Find k from the first set of values'],
+'Partnership':[
+'Share of the profit | money × time | 4,000 for 12 months and 6,000 for 8: 48 : 48 = 1 : 1']},
+105:{'Average':[
+'Average | {sum of all//number} | 4, 8 and 9: 21 ÷ 3 = 7',
+'Sum | average × number | 11 with the average 36: 11 × 36 = 396',
+'Equally spaced numbers | {first + last//2} | 7, 11, 15, 19: 26 ÷ 2 = 13',
+'Two groups | {n_{1}a_{1} + n_{2}a_{2}//n_{1} + n_{2}} | 20 with 60 and 30 with 70: 3,300 ÷ 50 = 66'],
+'Changes':[
+'Somebody joins | new value = old average + (rise × new number) | 24 with 15, now 16 with 25: 15 + 1 × 25 = 40',
+'Somebody is replaced | new − old = rise × number | 12 people, up 1.5: 18 more',
+'All values change | + k, or × k: the average does the same | All prices × 1.1: average × 1.1'],
+'Mixtures':[
+'Alligation | {cheap amount//dear amount} = {dear − mean//mean − cheap} | 240 and 300, mean 275: 25 : 35 = 5 : 7',
+'Taking out and replacing n times | left = V(1 − {x//V})^{n} | 60 litres, 12 out, twice: 60 × 0.64 = 38.4',
+'Adding water | pure part stays the same | 36 l of milk at 3/5: 36 × 5 ÷ 3 = 60 l in all']},
+106:{'Work':[
+'Rate | done in n days: {1//n} a day | 12 days: 1/12 a day',
+'A and B together | {ab//a + b} days | 12 and 24: 288 ÷ 36 = 8',
+'Units method | job = LCM of the days | 12 and 15: 60 units, 5 and 4 a day',
+'Three pairs known | all three = {sum of the pair rates//2} | 5, 4 and 3 units: 12 ÷ 2 = 6'],
+'Teams':[
+'Men, days and hours | M_{1}D_{1}H_{1} = M_{2}D_{2}H_{2} | 10 × 15 × 8 = 12 × 10 × 10',
+'With different jobs | {M_{1}D_{1}H_{1}//W_{1}} = {M_{2}D_{2}H_{2}//W_{2}} | Twice the work needs twice the man-days',
+'Efficiency | time is inverse to speed | A is 1.5 times as fast: times 2 : 3',
+'Wages | shared like the work done | 5 and 3 units a day for the same days: 5 : 3'],
+'Pipes':[
+'Fill and empty | {1//a} − {1//b} a hour | Fills in 6, empties in 12: 1/6 − 1/12 = 1/12, so 12 hours',
+'Leak | {ab//b − a} | Fills in 10, with a leak in 12: 120 ÷ 2 = 60 hours']},
+107:{'The basics':[
+'Distance | speed × time | 60 km/h for 2.5 h: 60 × 2.5 = 150 km',
+'Changing units | km/h × {5//18} = m/s | 72 × 5 ÷ 18 = 20 m/s',
+'Average speed | {whole distance//whole time} | Never the plain average of the speeds',
+'Same distance at x and y | {2xy//x + y} | 40 and 60: 4,800 ÷ 100 = 48',
+'Late and early | distance = {xy//y − x} × difference of the times | 12 and 15 km/h, 16 min: 60 × 16/60 = 16 km'],
+'Two that move':[
+'Towards each other | speeds are added | 540 km at 72 + 63: 540 ÷ 135 = 4 h',
+'In the same direction | speeds are subtracted | Lead of 2 km at 10 − 8: 1 h',
+'After they meet, needing a and b hours | {speed A//speed B} = √{{b//a}} | 4 h and 9 h: 3 : 2'],
+'Trains':[
+'Passing a pole or a person | {length//speed} | 180 m at 20 m/s: 9 s',
+'Passing a platform or bridge | {train + platform//speed} | 450 ÷ 18 = 25 s',
+'Two trains | {sum of the lengths//relative speed} | 300 ÷ 25 = 12 s'],
+'Boats, races and circles':[
+'Boat b, river r | down b + r, up b − r | 15 and 3: 18 and 12',
+'From down and up | b = {down + up//2}, r = {down − up//2} | 15 and 10: 12.5 and 2.5',
+'Race of L, A wins by x | {speed A//speed B} = {L//L − x} | 200 m by 20 m: 10 : 9',
+'Circle, first meeting | {track//relative speed} | 600 ÷ 12 = 50 s',
+'Circle, together at the start | LCM of the round times | 40 s and 60 s: 120 s']},
+108:{'Useful products':[
+'Square of a sum | (a + b)² = a² + 2ab + b² | 103² = 10,000 + 600 + 9 = 10,609',
+'Difference of squares | a² − b² = (a − b)(a + b) | 52² − 48² = 4 × 100 = 400',
+'Cube of a sum | (a + b)³ = a³ + b³ + 3ab(a + b)',
+'Sum of cubes | a³ + b³ = (a + b)(a² − ab + b²)',
+'Difference of cubes | a³ − b³ = (a − b)(a² + ab + b²)',
+'Three letters | (a + b + c)² = a² + b² + c² + 2(ab + bc + ca) | Sum 9, pairs 23: 81 − 46 = 35',
+'If a + b + c = 0 | a³ + b³ + c³ = 3abc | 1, 2 and −3: −18',
+'With 1/x | x² + {1//x²} = (x + {1//x})² − 2 | x + 1/x = 5: 25 − 2 = 23'],
+'Quadratic equations, ax² + bx + c = 0':[
+'Roots | x = {−b ± √{b² − 4ac}//2a} | x² − 5x + 6: (5 ± 1) ÷ 2, so 3 and 2',
+'Discriminant D = b² − 4ac | D > 0: two roots. D = 0: one. D < 0: none | x² + 10x + 25: 100 − 100 = 0',
+'Sum of the roots | −{b//a} | x² − 7x + 10: 7',
+'Product of the roots | {c//a} | x² − 7x + 10: 10',
+'Squares of the roots | p² + q² = (p + q)² − 2pq | 49 − 20 = 29',
+'Equation from its roots | x² − (sum)x + (product) = 0 | 2 and 5: x² − 7x + 10 = 0'],
+'Lowest and highest point':[
+'Where it is | x = −{b//2a} | x² − 6x + 14: x = 3',
+'Its value | c − {b²//4a} | 14 − 36/4 = 5'],
+'Cubic, ax³ + bx² + cx + d = 0':[
+'Roots | sum −{b//a}, sum of pairs {c//a}, product −{d//a} | x³ − 6x² + 11x − 6: 6, 11 and 6'],
+'Two linear equations':[
+'One solution, none, or endless | compare {a_{1}//a_{2}}, {b_{1}//b_{2}} and {c_{1}//c_{2}} | First two differ: one. Only the third differs: none. All equal: endless']},
+109:{'Rules':[
+'Multiply by a negative number | the sign turns around | −2x < 6 becomes x > −3',
+'Take 1 over both (same sign) | the sign turns around | 2 < 5, but 1/2 > 1/5',
+'Product (x − a)(x − b), a < b | < 0 between a and b, > 0 outside | (x − 2)(x − 8) < 0: 2 < x < 8',
+'Fraction | same signs as the product, but the bottom is never 0'],
+'Modulus':[
+'Meaning | ∣x − a∣ = distance from x to a | ∣x − 3∣ = 5: x = 8 or −2',
+'Less than | ∣x − a∣ < d means a − d < x < a + d | ∣x − 3∣ < 5: −2 < x < 8',
+'More than | ∣x − a∣ > d means x < a − d or x > a + d | ∣x − 3∣ > 5: x < −2 or x > 8',
+'Two distances | least value of ∣x − a∣ + ∣x − b∣ is ∣a − b∣ | 3 and −5: 8',
+'Sum | ∣a + b∣ ≤ ∣a∣ + ∣b∣'],
+'Averages, for positive numbers':[
+'Two numbers | {a + b//2} ≥ √{ab} | 4 and 9: 6.5 is more than 6',
+'Three numbers | {a + b + c//3} ≥ ∛(abc)',
+'x and 1/x | x + {1//x} ≥ 2 | Equal only for x = 1',
+'Fixed sum | the product is greatest when the parts are equal | Sum 12: 6 × 6 = 36',
+'Fixed product | the sum is least when the parts are equal | Product 36: 6 + 6 = 12',
+'Least value of ax + b/x | 2√{ab} | 4x + 9/x: 2 × √36 = 12']},
+110:{'Functions':[
+'f of g | f(g(x)): work out the inner one first | f = 2x + 3, f(f(1)) = f(5) = 13',
+'Inverse | swap x and y, then solve for y | y = 2x + 3 gives (x − 3)/2',
+'Even | f(−x) = f(x), mirror in the y-axis | x², ∣x∣',
+'Odd | f(−x) = −f(x), turned around (0, 0) | x³, 1/x',
+'Where it exists | bottom not 0, root of at least 0, log of more than 0 | √(x − 2): x ≥ 2'],
+'Special functions':[
+'Whole part [x] | largest whole number up to x | [3.7] = 3, and [−1.2] = −2',
+'Larger of two | max(a, b) = {a + b + ∣a − b∣//2} | 3 and 7: (10 + 4) ÷ 2 = 7',
+'Smaller of two | min(a, b) = {a + b − ∣a − b∣//2} | 3 and 7: (10 − 4) ÷ 2 = 3'],
+'Moving a graph':[
+'Up by k | y = f(x) + k',
+'Right by k | y = f(x − k) | (x − 2)² has its lowest point at x = 2',
+'Mirror in the x-axis | y = −f(x)',
+'Mirror in the y-axis | y = f(−x)',
+'Parabola | y = a(x − h)² + k has its turning point at (h, k) | (x − 2)² + 3: (2, 3)'],
+'Rules that name the function':[
+'f(x + y) = f(x) + f(y) | f(x) = kx | f(1) = 3: f(5) = 15',
+'f(x + y) = f(x) × f(y) | f(x) = a^{x} | f(1) = 2: f(5) = 32',
+'f(xy) = f(x) + f(y) | f(x) = log x']},
+111:{'Powers':[
+'Multiply | a^{m} × a^{n} = a^{m+n} | 2³ × 2⁴ = 2⁷ = 128',
+'Divide | a^{m} ÷ a^{n} = a^{m−n} | 2⁷ ÷ 2⁴ = 8',
+'Power of a power | (a^{m})^{n} = a^{mn} | (2³)² = 64',
+'Product | (ab)^{n} = a^{n}b^{n} | 6² = 4 × 9 = 36',
+'Zero and negative | a^{0} = 1, a^{−n} = {1//a^{n}} | 2⁻³ = 1/8',
+'Fraction | a^{m/n} = ⁿ√(a^{m}) | 8^{2/3} = 4'],
+'Surds':[
+'Product | √{a} × √{b} = √{ab} | √2 × √18 = 6',
+'Clear the bottom | {1//√{a} − √{b}} = {√{a} + √{b}//a − b} | 1/(√7 − √5) = (√7 + √5)/2',
+'Double root | √{a + b + 2√{ab}} = √{a} + √{b} | √(5 + 2√6) = √3 + √2'],
+'Logarithms':[
+'Meaning | log_{a} x = y means a^{y} = x | log₂ 8 = 3',
+'Product | log(xy) = log x + log y | log₆ 4 + log₆ 9 = log₆ 36 = 2',
+'Fraction | log({x//y}) = log x − log y',
+'Power | log(x^{n}) = n log x | log₂ 32 = 5',
+'Change of base | log_{a} x = {log x//log a} | log₄ 32 = 5/2',
+'Turn around | log_{a} b = {1//log_{b} a} | log₈ 2 = 1/3',
+'Chain | log_{a} b × log_{b} c = log_{a} c | log₃ 5 × log₅ 27 = 3',
+'Special values | log_{a} 1 = 0, log_{a} a = 1',
+'Conditions | x > 0, a > 0 and a ≠ 1',
+'Digits of N | [log₁₀ N] + 1 | 2⁵⁰: 50 × 0.301 = 15.05, so 16 digits']},
+112:{'Arithmetic progression (AP): add d every time':[
+'General form | a, a + d, a + 2d, a + 3d, … | 7, 11, 15, 19: a = 7, d = 4',
+'n-th term | T_{n} = a + (n − 1)d | 20th of 7, 11, 15: 7 + 19 × 4 = 83',
+'Sum of n terms | S_{n} = {n//2}[2a + (n − 1)d] | 20 terms: 10 × (14 + 76) = 900',
+'Sum, if the last term l is known | S_{n} = {n//2}(a + l) | 10 × (7 + 83) = 900',
+'Number of terms | n = {l − a//d} + 1 | 14, 21, …, 98: 84 ÷ 7 + 1 = 13',
+'Difference from two terms | d = {T_{m} − T_{n}//m − n} | 5th 22, 12th 57: 35 ÷ 7 = 5',
+'Arithmetic mean | {a + b//2} | Between 5 and 11: 16 ÷ 2 = 8',
+'Term from the sum | T_{n} = S_{n} − S_{n−1} | S = 3n² + 2n: 320 − 261 = 59',
+'Three terms | a − d, a, a + d | Sum 24: the middle one is 8',
+'Four terms | a − 3d, a − d, a + d, a + 3d',
+'Equal pairs | first + last = second + second last'],
+'Geometric progression (GP): multiply by r every time':[
+'General form | a, ar, ar², ar³, … | 5, 10, 20: a = 5, r = 2',
+'n-th term | T_{n} = a × r^{n−1} | 6th of 5, 10, 20: 5 × 32 = 160',
+'Sum of n terms | S_{n} = {a(r^{n} − 1)//r − 1} | 6 terms: 5 × 63 = 315',
+'Endless sum, −1 < r < 1 | S = {a//1 − r} | 18, 6, 2, …: 18 ÷ (2/3) = 27',
+'Geometric mean | √{ab} | Between 4 and 9: 6',
+'Three terms | {a//r}, a, ar | Product 216: the middle one is 6'],
+'Harmonic progression (HP)':[
+'Meaning | 1 over each term makes an AP | 1/2, 1/5, 1/8',
+'Harmonic mean | {2ab//a + b} | 40 and 60: 4,800 ÷ 100 = 48',
+'The three means | AM ≥ GM ≥ HM, and GM² = AM × HM | 4 and 16: 10, 8 and 6.4. 10 × 6.4 = 64'],
+'Special sums':[
+'1 + 2 + … + n | {n(n + 1)//2} | n = 10: 55',
+'1² + 2² + … + n² | {n(n + 1)(2n + 1)//6} | n = 10: 10 × 11 × 21 ÷ 6 = 385',
+'1³ + 2³ + … + n³ | [{n(n + 1)//2}]² | n = 10: 55 × 55 = 3,025',
+'First n odd numbers | n² | 1 + 3 + 5 + 7 = 16',
+'First n even numbers | n(n + 1) | 2 + 4 + 6 = 12',
+'Telescoping | {1//n(n + 1)} = {1//n} − {1//n + 1} | 1/2 + 1/6 + 1/12 = 3/4']},
+113:{'Angles':[
+'Triangle | the angles add up to 180°',
+'Outer angle | sum of the two far inner angles | 65° + 70° = 135°',
+'Polygon with n sides | inner sum (n − 2) × 180° | n = 6: 4 × 180 = 720',
+'Regular polygon | outer angle {360°//n} | n = 15: 360 ÷ 15 = 24',
+'Diagonals | {n(n − 3)//2} | n = 15: 15 × 12 ÷ 2 = 90'],
+'Triangles':[
+'Sides | ∣a − b∣ < c < a + b | 6 and 9: between 3 and 15',
+'Pythagoras | a² + b² = c² | 3-4-5, 5-12-13, 8-15-17, 7-24-25, 20-21-29',
+'30°-60°-90° | sides 1 : √{3} : 2',
+'45°-45°-90° | sides 1 : 1 : √{2}',
+'Median | AB² + AC² = 2(AD² + BD²) | D is the middle of BC',
+'Angle bisector | {BD//DC} = {AB//AC} | 10 and 15: 2 : 3',
+'Similar triangles | sides k, areas k² | 3 : 5 gives 9 : 25',
+'Height in a right triangle | h² = p × q | Parts 4 and 9: √36 = 6'],
+'Area of a triangle':[
+'Base and height | {1//2} × b × h | 12 and 8: 48',
+'Three sides | √{s(s − a)(s − b)(s − c)}, s = {a + b + c//2} | 13, 14, 15: √(21 × 8 × 7 × 6) = 84',
+'Equilateral | {√{3}//4} a² | Side 4: 4√3',
+'Two sides and the angle | {1//2} ab sin C | 6, 8 and 30°: 0.5 × 48 × 0.5 = 12',
+'Inner radius | r = {area//s} | 84 ÷ 21 = 4',
+'Outer radius | R = {abc//4 × area} | 13 × 14 × 15 ÷ 336 = 8.125'],
+'Centres':[
+'Centroid | divides each median 2 : 1 from the corner',
+'Right triangle | R = {longest side//2}, r = {a + b − c//2} | 6-8-10: R = 5, r = 2',
+'Incentre angle | ∠BIC = 90° + {A//2} | A = 40°: 90 + 20 = 110'],
+'Four sides':[
+'Parallelogram | base × height',
+'Rhombus | {d_{1} × d_{2}//2} | 16 × 30 ÷ 2 = 240',
+'Trapezium | {a + b//2} × h | 10, 20 and 12: 15 × 12 = 180',
+'Regular hexagon | {3√{3}//2} a² | Side 4: 24√3']},
+114:{'Length and area':[
+'Around the circle | 2πr | r = 14: 2 × 22/7 × 14 = 88',
+'Area | πr² | r = 14: 22/7 × 196 = 616',
+'Arc | {θ//360} × 2πr | 90°, r = 14: 88 ÷ 4 = 22',
+'Sector | {θ//360} × πr² | 90°, r = 14: 616 ÷ 4 = 154',
+'Segment | sector − triangle',
+'Ring | π(R² − r²) | 22/7 × (196 − 49) = 462'],
+'Angles':[
+'At the centre | twice the angle at the edge | 130° and 65°',
+'Same arc | equal angles at the edge',
+'Half circle | the angle is 90°',
+'Four points on a circle | opposite angles add up to 180° | 75° and 105°',
+'Tangent and chord | equal to the angle in the other part'],
+'Chords and tangents':[
+'Chord at distance d | 2√{r² − d²} | r = 13, d = 5: 2 × 12 = 24',
+'Two chords that cross | PA × PB = PC × PD | 6 × 10 = 4 × 15',
+'Two lines from outside | PA × PB = PC × PD, from P to both points',
+'Tangent and line | PT² = PA × PB | 4 × 9 = 36, so PT = 6',
+'Tangent from outside | √{d² − r²}, and both tangents are equal | d = 25, r = 7: 24',
+'Sides around a circle | AB + CD = BC + DA'],
+'Two circles, centres d apart':[
+'Outer common tangent | √{d² − (R − r)²} | 13, 9 and 4: √(169 − 25) = 12',
+'Inner common tangent | √{d² − (R + r)²} | 15, 5 and 4: √(225 − 81) = 12',
+'Touching | d = R + r outside, d = R − r inside']},
+115:{'Flat figures':[
+'Rectangle | area lw, perimeter 2(l + w)',
+'Square from its diagonal | {d²//2} | d = 10: 50',
+'Path outside, width w | (l + 2w)(b + 2w) − lb | 30 × 20 with 2: 816 − 600 = 216',
+'Two paths that cross | w(l + b − w)'],
+'Boxes':[
+'Box | volume lwh, surface 2(lw + wh + hl) | 5, 4, 3: 60 and 94',
+'Box, longest line | √{l² + w² + h²} | 12, 9, 8: √289 = 17',
+'Cube | a³, 6a², diagonal a√{3}',
+'Prism | base area × height',
+'Pyramid | {1//3} × base area × height'],
+'Round bodies':[
+'Cylinder | volume πr²h, side 2πrh, total 2πr(r + h) | r = 7, h = 10: 22/7 × 49 × 10 = 1,540',
+'Cone | volume {1//3}πr²h, side πrl, l² = r² + h² | r = 7, h = 24: 22/7 × 49 × 24 ÷ 3 = 1,232',
+'Sphere | volume {4//3}πr³, surface 4πr² | r = 3: 36π and 36π',
+'Half sphere | volume {2//3}πr³, side 2πr², total 3πr²',
+'Cut cone | {1//3}πh(R² + Rr + r²) | 6, 3 and 7: 22/7 × 7 × 63 ÷ 3 = 462'],
+'Growing and changing':[
+'Lengths × k | areas × k², volumes × k³ | k = 2: 4 and 8',
+'Melting | volume before = volume after | 288 ÷ 24 = 12 cones',
+'Number of small balls | ({R//r})³ | 6 and 2: 27',
+'Units | 1 m³ = 1,000 litres, 1 litre = 1,000 cm³']},
+116:{'Points':[
+'Distance | √{(x_{2} − x_{1})² + (y_{2} − y_{1})²} | (2, 3) to (14, 8): √(144 + 25) = 13',
+'Middle | ({x_{1} + x_{2}//2}, {y_{1} + y_{2}//2}) | (−4, 7) and (10, 1): (3, 4)',
+'Point at m : n | ({mx_{2} + nx_{1}//m + n}, {my_{2} + ny_{1}//m + n}) | (2, 3), (12, 8) at 2 : 3: (6, 5)',
+'Centroid | average of the three corners | (1, 2), (4, 8), (7, −1): (4, 3)',
+'Fourth corner of a parallelogram | D = A + C − B'],
+'Lines':[
+'Slope | m = {y_{2} − y_{1}//x_{2} − x_{1}} | (1, 2), (4, 11): 9 ÷ 3 = 3',
+'Slope form | y = mx + c',
+'Through a point | y − y_{1} = m(x − x_{1})',
+'Axis points a and b | {x//a} + {y//b} = 1 | 3x + 4y = 24: a = 8, b = 6',
+'Slope of ax + by + c = 0 | −{a//b}',
+'Parallel | m_{1} = m_{2}',
+'At a right angle | m_{1} × m_{2} = −1 | 2/3 and −3/2'],
+'Distances and areas':[
+'Point to line | {∣ax_{1} + by_{1} + c∣//√{a² + b²}} | (3, 4) to 3x + 4y = 50: 25 ÷ 5 = 5',
+'Two parallel lines | {∣c_{1} − c_{2}∣//√{a² + b²}} | 5x + 12y = 10 and 75: 65 ÷ 13 = 5',
+'Triangle | {1//2}∣x_{1}(y_{2} − y_{3}) + x_{2}(y_{3} − y_{1}) + x_{3}(y_{1} − y_{2})∣',
+'Line and axes | {1//2} × a × b | 8 and 6: 24',
+'Points of a grid | area = inside + {edge//2} − 1 | 17 + 16/2 − 1 = 24'],
+'Circles':[
+'Centre (a, b) | (x − a)² + (y − b)² = r²',
+'General form | x² + y² + 2gx + 2fy + c = 0: centre (−g, −f), r = √{g² + f² − c} | x² + y² − 6x + 8y = 0: (3, −4), r = 5'],
+'Mirrors':[
+'In the x-axis, y-axis, y = x | (x, −y), (−x, y), (y, x) | (3, 7) in y = x: (7, 3)']},
+117:{'Factors of N = p^{a} × q^{b} × r^{c}':[
+'Number of factors | (a + 1)(b + 1)(c + 1) | 360 = 2³ × 3² × 5: 4 × 3 × 2 = 24',
+'Sum of the factors | (1 + p + … + p^{a})(1 + q + … + q^{b}) … | 28: (1 + 2 + 4) × (1 + 7) = 56',
+'Product of the factors | N^{(number of factors)/2} | 36 has 9: 36^{4.5} = 6⁹',
+'Odd factors | leave out the 2 | 360: 3 × 2 = 6',
+'Ways as a product of two | {number of factors//2}, for a square rounded up | 72: 12 ÷ 2 = 6',
+'Numbers below N without a common factor | N(1 − {1//p})(1 − {1//q}) … | 120: 120 × 1/2 × 2/3 × 4/5 = 32'],
+'HCF and LCM':[
+'HCF | smallest power of each common prime | 72 and 120: 24',
+'LCM | largest power of each prime | 72 and 120: 360',
+'Two numbers | HCF × LCM = a × b | 24 × 360 = 72 × 120',
+'Fractions, LCM | {LCM of the tops//HCF of the bottoms} | 2/3 and 4/9: 4/3',
+'Fractions, HCF | {HCF of the tops//LCM of the bottoms} | 2/3 and 4/9: 2/9'],
+'With remainders':[
+'Same remainder r | LCM × k + r | 6, 8, 9 leave 3: 72 + 3 = 75',
+'Same gap g | LCM × k − g | 5, 6, 7 leave 3, 4, 5: 210 − 2 = 208',
+'Largest divisor with equal remainders | HCF of the differences | 77, 110, 176: 33'],
+'Factorials':[
+'Power of a prime p in n! | [{n//p}] + [{n//p²}] + [{n//p³}] + … | 5 in 100!: 20 + 4 = 24',
+'Zeros at the end of n! | count the fives | 80!: 16 + 3 = 19'],
+'Quick tests':[
+'By 4 and by 8 | last 2 digits, last 3 digits',
+'By 3 and by 9 | digit sum',
+'By 11 | alternating sum of the digits is 0 or a multiple of 11 | 7,315: 7 − 3 + 1 − 5 = 0']},
+118:{'Remainders':[
+'Basic | number = divisor × quotient + remainder | 47 = 6 × 7 + 5',
+'Sums and products | use the remainders instead | 23 × 38 by 7: 2 × 3 = 6',
+'Negative remainder | −k means divisor − k | −1 by 11 is 10',
+'Fermat, p prime | a^{p−1} leaves 1 when divided by p | 3⁶ by 7: 1',
+'Wilson, p prime | (p − 1)! leaves p − 1 when divided by p | 6! by 7: 6',
+'aⁿ − bⁿ | always divisible by a − b | 7² − 4² = 33 = 3 × 11',
+'aⁿ + bⁿ, n odd | always divisible by a + b | 2³ + 3³ = 35 = 5 × 7'],
+'Last digits':[
+'Circle of 4 | 2: 2486. 3: 3971. 7: 7931. 8: 8426',
+'Circle of 2 | 4: 46. 9: 91',
+'Always the same | 0, 1, 5 and 6',
+'How to use it | exponent ÷ 4, then take that entry | 7⁵⁵: 55 leaves 3, so 3',
+'Squares | end in 0, 1, 4, 5, 6 or 9'],
+'Digits':[
+'Two digits | 10a + b',
+'Number − reversed | 9(a − b) | 72 − 27 = 45',
+'Number + reversed | 11(a + b) | 47 + 74 = 121',
+'Three digits − reversed | 99(a − c) | 521 − 125 = 396'],
+'Other bases':[
+'Into base 10 | (xyz) in base b = xb² + yb + z | 123 in base 6: 36 + 12 + 3 = 51',
+'Out of base 10 | divide by b, and read the remainders upwards | 45 in base 6: 113']},
+119:{'Counting':[
+'One after the other | multiply | 3 shirts, 4 trousers: 3 × 4 = 12',
+'Factorial | n! = n(n − 1) … 1, and 0! = 1 | 5! = 120',
+'Rows of r from n | nPr = {n!//(n − r)!} | 5P3 = 5 × 4 × 3 = 60',
+'Teams of r from n | nCr = {n!//r!(n − r)!} | 9C2 = 9 × 8 ÷ 2 = 36',
+'Turned around | nCr = nC(n − r) | 9C7 = 9C2',
+'Next row | nCr + nC(r − 1) = (n + 1)Cr',
+'All choices | nC0 + nC1 + … + nCn = 2^{n} | 5 things: 32'],
+'Rows with rules':[
+'Equal things | {n!//p! q!} | LEVEL: 120 ÷ 4 = 30',
+'Repeats allowed | n^{r} | 3 letters from 5: 125',
+'k together | (n − k + 1)! × k! | 5 people, 2 together: 24 × 2 = 48',
+'Circle | (n − 1)! | 6 people: 120',
+'Necklace | {(n − 1)!//2} | 6 beads: 60',
+'All in wrong places | D_{2} = 1, D_{3} = 2, D_{4} = 9, D_{5} = 44'],
+'Sharing':[
+'n equal things, r people, 0 allowed | (n + r − 1)C(r − 1) | 8 and 3: 10C2 = 45',
+'Each gets at least 1 | (n − 1)C(r − 1) | 12 and 3: 11C2 = 55',
+'n different things, r people | r^{n} | 4 gifts, 3 children: 81',
+'Two equal teams | divide by 2! | 8 into 4 and 4: 70 ÷ 2 = 35'],
+'Figures':[
+'Handshakes, lines | nC2 | 12 people: 66',
+'Triangles from n points, m in line | nC3 − mC3 | 12 and 5: 220 − 10 = 210',
+'Ways on a grid, a right and b up | (a + b)Ca | 5 and 3: 56',
+'Rectangles in an a × b grid | (a + 1)C2 × (b + 1)C2 | 3 × 4: 6 × 10 = 60'],
+'Sets':[
+'Two sets | A or B = A + B − both | 60 + 50 − 25 = 85',
+'Three sets | A + B + C − (AB + BC + CA) + ABC | 135 − 53 + 10 = 92',
+'Places counted | A + B + C = one + 2 × two + 3 × three',
+'Least overlap of two | A + B − 100% | 70 + 60 − 100 = 30%']},
+120:{'The basics':[
+'Probability | {good results//all results} | Prime on a die: 3/6',
+'Opposite | P(not A) = 1 − P(A)',
+'At least one | 1 − P(none) | 3 coins: 1 − 1/8 = 7/8',
+'Odds a to b | P = {a//a + b} | 3 to 2: 3/5'],
+'Together':[
+'A or B | P(A) + P(B) − P(both) | King or heart: 4/52 + 13/52 − 1/52 = 4/13',
+'A and B, independent | P(A) × P(B) | 1/2 × 1/3 = 1/6',
+'A, and then B | P(A) × P(B after A) | 2 red of 5 red, 3 blue: 5/8 × 4/7 = 5/14',
+'Exactly one | P(A) + P(B) − 2P(both)'],
+'If you know something':[
+'A, if B is known | {P(A and B)//P(B)} | Sum 8, one shows 5: 2/5',
+'Bayes | {P(A) P(B if A)//all ways to B} | Boxes with 4/5 and 2/5 red: 4/6 = 2/3'],
+'Repeating':[
+'Exactly r of n | nCr × p^{r} × (1 − p)^{n−r} | 2 heads in 3: 3 × 1/8 = 3/8',
+'Average win | sum of (value × probability) | One die: 21 ÷ 6 = 3.5'],
+'Numbers to know':[
+'Two dice, 36 results | sums 2 to 12 have 1, 2, 3, 4, 5, 6, 5, 4, 3, 2, 1 ways',
+'Coins | 2^{n} results | 5 coins: 32',
+'Cards | 52 cards, 4 suits of 13, 12 picture cards, 26 red']}
+};
