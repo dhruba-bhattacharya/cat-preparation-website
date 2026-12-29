@@ -22,3 +22,5 @@ A study site for CAT, with VARC, LRDI and Quant sections. Live at https://my-cat
     python3 -m http.server 8000
 
 Then open http://localhost:8000.
+
+PDF pages are drawn with pdf.js (Apache License 2.0, see site/pdfjs-LICENSE.txt). PDFs that the owner adds stay in the browser.
